@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryker Crafts | Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel&family=Cormorant+SC:wght@400;700&family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header class="navbar">
+    <a href="index.html" class="logo">Ryker Crafts</a>
+    <ul class="nav-links">
+      <li><a href="index.html" >HOME</a></li>
+      <li><a href="shop.html" class="active">SHOP</a></li>
+      <li><a href="about.html" >About Us</a></li>
+    </ul>
+  </header>
+
+  <div class="toolbar">
+    <select id="category">
+      <option value="all">Category &#8964;</option>
+      <option value="gloves">Gloves &amp; Gauntlets</option>
+      <option value="head">Head &amp; Neck</option>
+      <option value="weapons">Weapons</option>
+      <option value="armor">Armor &amp; Padding</option>
+    </select>
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Search products">
+      <svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg>
+    </div>
+    <svg class="icon" viewBox="0 0 24 24" style="width:24px;height:24px;"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+  </div>
+
+  <h2 class="shop-title">Special Offers</h2>
+  <div class="offers">
+    <button class="arrow">&#9664;</button>
+    <div class="offer-list">
+      <div class="offer-card">
+        <div class="offer-img"></div>
+        <div class="offer-info">
+          <span>Spes Lobster Gloves V3</span><button class="btn-white">Buy Now</button>
+          <span>$238.00</span><button class="btn-outline">More Details</button>
+        </div>
+      </div>
+      <div class="offer-card">
+        <div class="offer-img"></div>
+        <div class="offer-info">
+          <span>Red Dragon HEMA Jacket</span><button class="btn-white">Buy Now</button>
+          <span>$249.00</span><button class="btn-outline">More Details</button>
+        </div>
+      </div>
+    </div>
+    <button class="arrow">&#9654;</button>
+  </div>
+
+  <section class="all-products">
+    <h2>ALL PRODUCTS</h2>
+    <!-- To use real photos, replace each <div class="thumb"></div> with <img class="thumb" src="images/name.jpg" alt="..."> -->
+    <div class="grid" id="grid">
+      <div class="product" data-category="gloves">
+        <div class="thumb"></div>
+        <div class="product-info">
+          <span class="name">Ryker Heavy HEMA Gauntlets</span>
+          <span>$220</span>
+          <button class="cart-btn" title="Add to cart"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></button>
+        </div>
+      </div>
+      <div class="product" data-category="head">
+        <div class="thumb"></div>
+        <div class="product-info">
+          <span class="name">350N Fencing Mask</span>
+          <span>$97</span>
+          <button class="cart-btn" title="Add to cart"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></button>
+        </div>
+      </div>
+      <div class="product" data-category="weapons">
+        <div class="thumb"></div>
+        <div class="product-info">
+          <span class="name">Kingston Arms Sport Feder</span>
+          <span>$302</span>
+          <button class="cart-btn" title="Add to cart"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></button>
+        </div>
+      </div>
+      <div class="product" data-category="weapons">
+        <div class="thumb"></div>
+        <div class="product-info">
+          <span class="name">Knightshop Synthetic Longsword</span>
+          <span>$84</span>
+          <button class="cart-btn" title="Add to cart"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></button>
+        </div>
+      </div>
+      <div class="product" data-category="armor">
+        <div class="thumb"></div>
+        <div class="product-info">
+          <span class="name">Red Dragon Shin Guards</span>
+          <span>$105</span>
+          <button class="cart-btn" title="Add to cart"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></button>
+        </div>
+      </div>
+      <div class="product" data-category="head">
+        <div class="thumb"></div>
+        <div class="product-info">
+          <span class="name">Gorget (Throat Protector)</span>
+          <span>$34</span>
+          <button class="cart-btn" title="Add to cart"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></button>
+        </div>
+      </div>
+      <div class="product" data-category="weapons">
+        <div class="thumb"></div>
+        <div class="product-info">
+          <span class="name">Red Dragon Synthetic Messer</span>
+          <span>$97</span>
+          <button class="cart-btn" title="Add to cart"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></button>
+        </div>
+      </div>
+      <div class="product" data-category="armor">
+        <div class="thumb"></div>
+        <div class="product-info">
+          <span class="name">Heavy Practice Buckler</span>
+          <span>$45</span>
+          <button class="cart-btn" title="Add to cart"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <p class="no-result" id="noResult">No products found.</p>
+  </section>
+
+  <footer class="footer">
+    <div class="contacts">
+      General Inquiries: info@rykercrafts.com<br>
+      Customer Support: support@rykercrafts.com<br>
+      Facebook Messenger: m.me/rykercrafts<br>
+      Instagram: @rykercrafts
+    </div>
+    <div class="links-row">
+      <div><a href="#">Accessibility</a> | <a href="#">Legal Notice</a> | <a href="#">Privacy Policy</a> | <a href="#">Cookie Settings</a></div>
+      <div class="socials">
+        <a href="https://www.facebook.com/rykercrafts" target="_blank" title="Facebook"><svg class="icon" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+        <a href="https://www.instagram.com/rykercrafts" target="_blank" title="Instagram"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg></a>
+      </div>
+    </div>
+    <div class="copyright">&copy; 2026 Ryker Crafts. All rights reserved.</div>
+  </footer>
+</div>
+
+<script>
+  // Basic filter: by category and by search text
+  var search = document.getElementById('search');
+  var category = document.getElementById('category');
+  var products = document.querySelectorAll('.product');
+  var noResult = document.getElementById('noResult');
+
+  function filterProducts() {
+    var text = search.value.toLowerCase();
+    var cat = category.value;
+    var shown = 0;
+    for (var i = 0; i < products.length; i++) {
+      var name = products[i].querySelector('.name').textContent.toLowerCase();
+      var matchText = name.indexOf(text) !== -1;
+      var matchCat = (cat === 'all') || (products[i].getAttribute('data-category') === cat);
+      if (matchText && matchCat) { products[i].style.display = ''; shown++; }
+      else { products[i].style.display = 'none'; }
+    }
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+  search.addEventListener('input', filterProducts);
+  category.addEventListener('change', filterProducts);
+</script>
+</body>
+</html>
