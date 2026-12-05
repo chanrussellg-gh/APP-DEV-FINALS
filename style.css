@@ -1,0 +1,157 @@
+/* ===== Ryker Crafts - style.css ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; }
+
+.page { max-width: 1000px; margin: 0 auto; background: #000; }
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 12px 20px;
+  background: #000;
+  border-bottom: 2px solid #fff;
+}
+.logo {
+  font-family: 'Cormorant SC', Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.nav-links { display: flex; gap: 40px; list-style: none; }
+.nav-links a { font-size: 14px; padding-bottom: 2px; }
+.nav-links a.active { border-bottom: 1px solid #fff; }
+.nav-links a:hover { opacity: 0.7; }
+
+/* ---------- HERO SLIDER (home) ---------- */
+.hero {
+  position: relative;
+  background: #f0f2f5;
+  height: 340px;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slide { display: none; width: 100%; height: 100%; align-items: center; justify-content: center; }
+.slide.show { display: flex; }
+.placeholder-icon, .thumb, .offer-img {
+  background-color: #f0f2f5;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 45%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='6' y='6' width='88' height='88' rx='8' fill='none' stroke='%239299a3' stroke-width='6'/%3E%3Ccircle cx='68' cy='30' r='9' fill='%239299a3'/%3E%3Cpath d='M12 82 L38 40 L58 66 L68 54 L88 82 Z' fill='%239299a3'/%3E%3C/svg%3E");
+}
+.placeholder-icon { width: 100%; height: 100%; background-size: auto 90%; }
+.slide-caption {
+  position: absolute; top: 20px; left: 0; right: 0; text-align: center;
+  color: #222; font-family: 'Cormorant SC', serif; font-size: 22px; font-weight: 700;
+}
+.dots { position: absolute; bottom: 14px; left: 0; right: 0; display: flex; justify-content: center; gap: 14px; }
+.dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid #fff; background: transparent; cursor: pointer; }
+.dot.on { background: #fff; }
+
+/* ---------- SECTIONS WITH LINE HEADING ---------- */
+.section { background: #000; padding: 20px 20px 24px; }
+.line-heading { display: flex; align-items: center; gap: 14px; margin: 0 -20px 14px; }
+.line-heading::before, .line-heading::after { content: ""; flex: 1; border-top: 1px solid #fff; }
+.line-heading::before { flex: 0 0 100px; }
+.line-heading h2 {
+  font-family: 'Cinzel', Georgia, serif;
+  font-weight: 400;
+  font-size: 28px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.text-block {
+  font-family: 'Cormorant SC', Georgia, serif;
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 10px;
+  letter-spacing: 0.3px;
+}
+
+/* product description boxes on home */
+.info-row { display: flex; gap: 14px; margin-top: 18px; flex-wrap: wrap; }
+.info-box { flex: 1 1 200px; border: 1px solid #fff; padding: 12px; text-align: center; }
+.info-box h3 { font-family: 'Cinzel', serif; font-weight: 400; font-size: 16px; margin-bottom: 6px; }
+.info-box p { font-family: 'Cormorant SC', serif; font-size: 14px; line-height: 1.5; }
+.btn-link {
+  display: inline-block; margin-top: 16px; background: #fff; color: #000;
+  padding: 6px 18px; border-radius: 2px; font-size: 13px;
+}
+.center { text-align: center; }
+
+/* ---------- SHOP PAGE ---------- */
+.toolbar { display: flex; align-items: center; gap: 14px; padding: 14px 20px; }
+.toolbar select {
+  background: #000; color: #fff; border: none; font-size: 14px; cursor: pointer;
+}
+.search-box {
+  flex: 1; display: flex; align-items: center;
+  background: #000; border: 1px solid #fff; border-radius: 3px; padding: 0 8px; height: 32px;
+}
+.search-box input {
+  flex: 1; background: transparent; border: none; outline: none; color: #fff; font-size: 14px;
+}
+.icon { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2; }
+
+.shop-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 400; font-size: 22px; text-align: center; margin: 8px 0 14px;
+  text-transform: uppercase;
+}
+.offers { display: flex; align-items: center; gap: 10px; padding: 0 20px; }
+.arrow {
+  width: 20px; height: 20px; border: 1px solid #fff; background: transparent; color: #fff;
+  font-size: 11px; cursor: pointer; flex: none;
+}
+.offer-list { flex: 1; display: flex; gap: 8px; }
+.offer-card { flex: 1; background: #1a1a1a; }
+.offer-img { height: 150px; }
+.offer-info { padding: 6px 8px 8px; display: grid; grid-template-columns: 1fr auto; gap: 6px 6px; font-size: 12px; align-items: center; }
+.btn-white { background: #fff; color: #000; border: none; padding: 3px 12px; font-size: 11px; cursor: pointer; }
+.btn-outline { background: transparent; color: #fff; border: 1px solid #fff; padding: 2px 8px; font-size: 11px; cursor: pointer; }
+
+.all-products { padding: 22px 20px 20px; }
+.all-products h2 {
+  font-family: 'Cinzel', Georgia, serif; font-weight: 400; font-size: 18px;
+  border-bottom: 1px solid #fff; padding-bottom: 4px; margin-bottom: 14px;
+}
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.product { background: #1a1a1a; }
+.thumb { height: 120px; }
+.product-info { padding: 6px; font-size: 11px; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 4px; }
+.product-info .name { grid-column: 1 / -1; min-height: 28px; }
+.cart-btn { background: #fff; border: none; width: 20px; height: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.cart-btn .icon { stroke: #000; width: 13px; height: 13px; }
+.no-result { text-align: center; padding: 20px; display: none; }
+
+/* ---------- FOOTER ---------- */
+.footer { background: #888; color: #fff; padding: 8px 8px 10px; font-size: 11.5px; line-height: 1.3; margin-top: 4px; }
+.footer .contacts { padding-bottom: 6px; border-bottom: 2px solid #fff; }
+.footer .links-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 2px solid #fff; }
+.footer .links-row a:hover { text-decoration: underline; }
+.socials { display: flex; gap: 10px; }
+.socials .icon { width: 22px; height: 22px; stroke-width: 1.5; }
+.copyright { text-align: center; padding-top: 8px; }
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 700px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .navbar, .nav-links { gap: 18px; }
+  .hero { height: 220px; }
+  .offer-img { height: 110px; }
+}
