@@ -1,216 +1,413 @@
-/* ===== Ryker Crafts - style.css (responsive) ===== */
-:root {
-  --pad: clamp(14px, 4vw, 60px);   /* side spacing that grows with the screen */
-  --nav-h: 58px;
+/* Group #_ APP DEV FINALS WEBSITE */
+/* CHAN, LUMBANG, ALONZO, FLORES, MENDOZA */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-html { scroll-behavior: smooth; }
 
 body {
-  background: #000;
-  color: #fff;
+  background: black;
+  color: white;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
-  padding-top: var(--nav-h);   /* space for the fixed header */
-  overflow-x: hidden;
-}
-
-a { color: inherit; text-decoration: none; }
-img { max-width: 100%; }
-
-.page {
-  width: 100%;
-  background: #000;
-  /* sticky footer: page is at least as tall as the screen, footer pushed to the bottom */
-  min-height: calc(100vh - var(--nav-h));
-  min-height: calc(100dvh - var(--nav-h));
+  padding-top: 57px;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
-.page > * { flex-shrink: 0; }
-.page > .footer { margin-top: auto; }
 
-/* ---------- NAVBAR (always visible, full width) ---------- */
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.content {
+  flex: 1;
+}
+
 .navbar {
   position: fixed;
-  top: 0; left: 0; right: 0;
-  height: var(--nav-h);
-  z-index: 1000;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 55px;
+  background: black;
+  border-bottom: 2px solid white;
+  padding: 0 20px;
   display: flex;
   align-items: center;
-  gap: clamp(16px, 4vw, 48px);
-  padding: 0 var(--pad);
-  background: #000;
-  border-bottom: 2px solid #fff;
+  z-index: 100;
 }
+
 .logo {
   font-family: 'Cormorant SC', Georgia, serif;
-  font-size: clamp(18px, 2.4vw, 26px);
-  font-weight: 700;
-  letter-spacing: 0.5px;
-  white-space: nowrap;
-  cursor: default;          /* not clickable */
-  pointer-events: none;
-  user-select: none;
+  font-size: 24px;
+  font-weight: bold;
+  margin-right: 30px;
 }
-.nav-links { display: flex; gap: clamp(14px, 3.5vw, 44px); list-style: none; }
-.nav-links a { font-size: clamp(12px, 1.4vw, 15px); padding-bottom: 2px; white-space: nowrap; }
-.nav-links a.active { border-bottom: 1px solid #fff; }
-.nav-links a:hover { opacity: 0.7; }
 
-/* ---------- HERO SLIDER (home) ---------- */
-.hero {
-  position: relative;
+.navbar a {
+  margin-right: 30px;
+  font-size: 14px;
+  padding-bottom: 2px;
+}
+
+.navbar a.active {
+  border-bottom: 1px solid white;
+}
+
+.image-box {
   background: #f0f2f5;
-  height: clamp(220px, 50vh, 560px);
-  margin-top: 4px;
+  color: #9299a3;
   display: flex;
   align-items: center;
   justify-content: center;
-}
-.slide { display: none; width: 100%; height: 100%; align-items: center; justify-content: center; }
-.slide.show { display: flex; }
-.placeholder-icon, .thumb, .offer-img {
-  background-color: #f0f2f5;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: auto 80%;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='6' y='6' width='88' height='88' rx='8' fill='none' stroke='%239299a3' stroke-width='6'/%3E%3Ccircle cx='68' cy='30' r='9' fill='%239299a3'/%3E%3Cpath d='M12 82 L38 40 L58 66 L68 54 L88 82 Z' fill='%239299a3'/%3E%3C/svg%3E");
-}
-.placeholder-icon { width: 100%; height: 100%; background-size: auto 90%; }
-.dots { position: absolute; bottom: 14px; left: 0; right: 0; display: flex; justify-content: center; gap: 14px; }
-.dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid #fff; background: transparent; cursor: pointer; }
-.dot.on { background: #fff; }
-
-/* ---------- SECTIONS WITH LINE HEADING ---------- */
-.section { background: #000; padding: 24px var(--pad) 28px; }
-.line-heading { display: flex; align-items: center; gap: 14px; margin: 0 calc(var(--pad) * -1) 14px; }
-.line-heading::before, .line-heading::after { content: ""; flex: 1; border-top: 1px solid #fff; }
-.line-heading::before { flex: 0 0 clamp(30px, 8vw, 120px); }
-.line-heading h2 {
-  font-family: 'Cinzel', Georgia, serif;
-  font-weight: 400;
-  font-size: clamp(22px, 3vw, 34px);
-  letter-spacing: 1px;
-  text-transform: uppercase;
   text-align: center;
 }
+
+.hero-img {
+  height: 350px;
+  font-size: 28px;
+  margin-top: 4px;
+}
+
+.dots {
+  background: #f0f2f5;
+  text-align: center;
+  padding-bottom: 12px;
+}
+
+.dot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #9299a3;
+  border-radius: 50%;
+  margin: 0 6px;
+}
+
+.dot.on {
+  background: #9299a3;
+}
+
+.section {
+  padding: 20px;
+}
+
+.heading-row {
+  display: flex;
+  align-items: center;
+  margin: 20px 0 14px 0;
+}
+
+.line {
+  flex: 1;
+  border-top: 1px solid white;
+}
+
+.line.short {
+  flex: none;
+  width: 80px;
+}
+
+.heading-row h2 {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 30px;
+  font-weight: normal;
+  text-transform: uppercase;
+  margin: 0 15px;
+}
+
 .text-block {
   font-family: 'Cormorant SC', Georgia, serif;
-  font-size: clamp(15px, 1.6vw, 19px);
+  font-size: 18px;
   line-height: 1.6;
   text-align: center;
-  max-width: 820px;
-  margin: 0 auto 10px;
-  letter-spacing: 0.3px;
+  width: 80%;
+  margin: 0 auto 10px auto;
 }
 
-/* product description boxes on home */
 .info-row {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   margin-top: 18px;
 }
-.info-box { border: 1px solid #fff; padding: 14px; text-align: center; }
-.info-box h3 { font-family: 'Cinzel', serif; font-weight: 400; font-size: 17px; margin-bottom: 6px; }
-.info-box p { font-family: 'Cormorant SC', serif; font-size: 15px; line-height: 1.5; }
-.btn-link {
-  display: inline-block; margin-top: 18px; background: #fff; color: #000;
-  padding: 8px 22px; border-radius: 2px; font-size: 14px;
-}
-.center { text-align: center; }
 
-/* ---------- SHOP PAGE ---------- */
-.toolbar { display: flex; align-items: center; gap: 14px; padding: 14px var(--pad); }
+.info-box {
+  width: 23%;
+  margin: 1%;
+  border: 1px solid white;
+  padding: 14px;
+  text-align: center;
+}
+
+.info-box h3 {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 17px;
+  font-weight: normal;
+  margin-bottom: 6px;
+}
+
+.info-box p {
+  font-family: 'Cormorant SC', Georgia, serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.center {
+  text-align: center;
+}
+
+.btn-link {
+  display: inline-block;
+  margin-top: 18px;
+  background: white;
+  color: black;
+  padding: 8px 22px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+}
+
 .toolbar select {
-  background: #000; color: #fff; border: none; font-size: 14px; cursor: pointer; max-width: 150px;
+  background: black;
+  color: white;
+  border: 1px solid white;
+  padding: 7px;
+  margin-right: 12px;
 }
-.search-box {
-  flex: 1; min-width: 0; display: flex; align-items: center;
-  background: #000; border: 1px solid #fff; border-radius: 3px; padding: 0 8px; height: 34px;
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+  background: black;
+  color: white;
+  border: 1px solid white;
+  padding: 8px;
+  font-size: 14px;
 }
-.search-box input {
-  flex: 1; min-width: 0; background: transparent; border: none; outline: none; color: #fff; font-size: 14px;
+
+.search-btn {
+  background: white;
+  color: black;
+  border: 1px solid white;
+  padding: 8px 14px;
+  font-size: 14px;
 }
-.icon { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2; flex: none; }
 
 .shop-title {
   font-family: 'Playfair Display', Georgia, serif;
-  font-weight: 400; font-size: clamp(20px, 2.6vw, 28px); text-align: center; margin: 8px 0 14px;
+  font-size: 26px;
+  font-weight: normal;
+  text-align: center;
   text-transform: uppercase;
+  margin: 8px 0 14px 0;
 }
-.offers { display: flex; align-items: center; gap: 10px; padding: 0 var(--pad); }
+
+.offers {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
 .arrow {
-  width: 22px; height: 22px; border: 1px solid #fff; background: transparent; color: #fff;
-  font-size: 11px; cursor: pointer; flex: none;
+  width: 22px;
+  height: 22px;
+  border: 1px solid white;
+  text-align: center;
+  line-height: 20px;
+  font-size: 10px;
 }
-.offer-list { flex: 1; min-width: 0; display: flex; gap: 10px; }
-.offer-card { flex: 1; min-width: 0; background: #1a1a1a; }
-.offer-img { height: clamp(150px, 22vw, 300px); }
+
+.offer-list {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.offer-card {
+  width: 48%;
+  margin: 1%;
+  background: #1a1a1a;
+}
+
+.offer-img {
+  height: 170px;
+  font-size: 18px;
+}
+
 .offer-info {
-  padding: 8px 10px 10px; display: grid; grid-template-columns: 1fr auto;
-  gap: 6px; font-size: clamp(12px, 1.2vw, 14px); align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  font-size: 14px;
+  line-height: 1.6;
 }
-.btn-white, .btn-outline { display: inline-block; text-align: center; text-decoration: none; }
-.btn-white { background: #fff; color: #000; border: none; padding: 4px 14px; font-size: 12px; cursor: pointer; }
-.btn-outline { background: transparent; color: #fff; border: 1px solid #fff; padding: 3px 10px; font-size: 12px; cursor: pointer; }
-.btn-white:hover, .btn-outline:hover { opacity: 0.8; }
-.offer-btn { grid-row: 1 / span 2; grid-column: 2; align-self: center; width: 28px; height: 26px; }
-.offer-btn .icon { width: 16px; height: 16px; }
 
-.all-products { padding: 26px var(--pad) 24px; }
+.all-products {
+  padding: 26px 20px 24px 20px;
+}
+
 .all-products h2 {
-  font-family: 'Cinzel', Georgia, serif; font-weight: 400; font-size: clamp(18px, 2vw, 24px);
-  border-bottom: 1px solid #fff; padding-bottom: 4px; margin-bottom: 16px;
-}
-/* as many columns as fit: 8 on big screens, 4 on laptops, 2 on phones */
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
-.product { background: #1a1a1a; }
-.thumb { aspect-ratio: 4 / 3; width: 100%; }
-.product-info { padding: 8px; font-size: 12px; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 4px; }
-.product-info .name { grid-column: 1 / -1; min-height: 30px; }
-.cart-btn { background: #fff; border: none; width: 24px; height: 22px; cursor: pointer; text-decoration: none; display: flex; align-items: center; justify-content: center; }
-.cart-btn:hover { opacity: 0.8; }
-.cart-btn .icon { stroke: #000; width: 14px; height: 14px; }
-.no-result { text-align: center; padding: 20px; display: none; }
-
-/* ---------- FOOTER ---------- */
-.footer { background: #888; color: #fff; padding: 10px var(--pad) 12px; font-size: 12.5px; line-height: 1.4; margin-top: 4px; }
-.footer .contacts { padding-bottom: 8px; border-bottom: 2px solid #fff; }
-.footer .links-row {
-  display: flex; justify-content: space-between; align-items: center;
-  flex-wrap: wrap; gap: 8px; padding: 8px 0; border-bottom: 2px solid #fff;
-}
-.footer .links-row a:hover { text-decoration: underline; }
-.socials { display: flex; gap: 12px; }
-.socials .icon { width: 24px; height: 24px; stroke-width: 1.5; }
-.copyright { text-align: center; padding-top: 10px; }
-
-/* ---------- TABLET ---------- */
-@media (max-width: 900px) {
-  .grid { grid-template-columns: repeat(3, 1fr); }
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 22px;
+  font-weight: normal;
+  border-bottom: 1px solid white;
+  padding-bottom: 4px;
+  margin-bottom: 16px;
 }
 
-/* ---------- PHONE ---------- */
-@media (max-width: 600px) {
-  :root { --nav-h: 52px; }
-  .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
-  .offers { flex-direction: column; align-items: stretch; }
-  .arrow { display: none; }
-  .offer-list { flex-direction: column; }
-  .offer-img { height: 170px; }
-  .toolbar { gap: 8px; }
-  .toolbar select { max-width: 105px; font-size: 13px; }
-  .line-heading::before { flex-basis: 20px; }
-  .footer .links-row { flex-direction: column; align-items: flex-start; }
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
 }
 
-/* very small phones */
-@media (max-width: 360px) {
-  .navbar { gap: 10px; }
-  .nav-links { gap: 10px; }
-  .grid { grid-template-columns: 1fr 1fr; }
+.product {
+  width: 23%;
+  margin: 1%;
+  background: #1a1a1a;
+}
+
+.product-img {
+  height: 130px;
+  font-size: 14px;
+}
+
+.product-info {
+  padding: 8px;
+  font-size: 12px;
+}
+
+.product-info .name {
+  min-height: 32px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ext-btn {
+  display: inline-block;
+  width: 26px;
+  height: 24px;
+  line-height: 24px;
+  text-align: center;
+  background: white;
+  color: black;
+  font-size: 16px;
+}
+
+.footer {
+  background: #888;
+  padding: 10px 20px 12px 20px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
+.contacts {
+  padding-bottom: 8px;
+  border-bottom: 2px solid white;
+}
+
+.links-row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 8px 0;
+  border-bottom: 2px solid white;
+}
+
+.socials a {
+  margin-left: 14px;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 10px;
+}
+
+@media (max-width: 800px) {
+  .info-box {
+    width: 48%;
+  }
+  .product {
+    width: 31.3%;
+  }
+  .hero-img {
+    height: 250px;
+  }
+  .text-block {
+    width: 95%;
+  }
+}
+
+@media (max-width: 500px) {
+  .navbar {
+    padding: 0 10px;
+  }
+  .logo {
+    font-size: 18px;
+    margin-right: 14px;
+  }
+  .navbar a {
+    margin-right: 14px;
+    font-size: 12px;
+  }
+  .hero-img {
+    height: 180px;
+  }
+  .heading-row h2 {
+    font-size: 22px;
+    margin: 0 10px;
+  }
+  .line.short {
+    width: 20px;
+  }
+  .info-box {
+    width: 98%;
+  }
+  .arrow {
+    display: none;
+  }
+  .offers {
+    padding: 0 10px;
+  }
+  .offer-card {
+    width: 98%;
+  }
+  .product {
+    width: 48%;
+  }
+  .toolbar {
+    padding: 14px 10px;
+  }
+  .toolbar select {
+    width: 90px;
+    margin-right: 8px;
+  }
+  .search-btn {
+    padding: 8px;
+  }
+  .all-products {
+    padding: 20px 10px;
+  }
+  .footer {
+    padding: 10px;
+  }
+  .socials a {
+    margin: 0 14px 0 0;
+  }
+  .links-row {
+    flex-direction: column;
+  }
 }
