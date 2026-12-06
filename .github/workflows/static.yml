@@ -1,9 +1,13 @@
-# Deploys the site to GitHub Pages as plain static files (no Jekyll build step)
+# Group #_ APP DEV FINALS WEBSITE
+# CHAN, LUMBANG, ALONZO, FLORES, MENDOZA
+
+# for the record, this is a file provided by AI just so that committing changes is much faster and has no error. before i added this, there were lots of problems.. so leave this be!
+
 name: Deploy static content to Pages
 
 on:
   push:
-    branches: ["main"]   # change to "master" if your branch is named master
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -11,7 +15,6 @@ permissions:
   pages: write
   id-token: write
 
-# Don't cancel a deploy that is already running
 concurrency:
   group: "pages"
   cancel-in-progress: false
